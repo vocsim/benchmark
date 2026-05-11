@@ -1,25 +1,25 @@
 datasets:
   vocsim_full:
-    id: anonymous-submission000/vocsim
+    id: vocsim/public
     subset: null
     split: train
 
   vocsim_subset_bs1:
-    id: anonymous-submission000/vocsim
+    id: vocsim/public
     subset: BS1
     split: train
 
   avian_perception:
-    id: anonymous-submission000/vocsim-applications-avian-perception
+    id: vocsim/avian-perception-benchmark
     subset: null
     split: train
 
   mouse_identity:
-    id: anonymous-submission000/vocsim-applications-mouse-identity
+    id: vocsim/mouse-identity-classification-benchmark
     subset: null
     split: train
 
   mouse_strain:
-    id: anonymous-submission000/vocsim-applications-mouse-strain
+    id: vocsim/mouse-strain-classification-benchmark
     subset: null
     split: train

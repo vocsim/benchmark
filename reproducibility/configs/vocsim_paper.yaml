@@ -12,7 +12,7 @@ logging:
 
 # --- Dataset ---
 dataset:
-  id: anonymous-submission000/vocsimfull
+  id: vocsim/public
   subset: null
   split: train
   subsets_to_run: &subsets_to_process [BS1, BS2, BS3, BS4, BS5, BC, HP, HS1, HS2, HU1, HU2, HU3, HU4, HW1, HW2, HW3, HW4, ES1, OC1]

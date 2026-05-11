@@ -11,7 +11,7 @@ logging:
   level: INFO
 
 dataset:
-  id: anonymous-submission000/vocsim-applications-mouse-strain
+  id: vocsim/mouse-strain-classification-benchmark
   subset: null
   split: train
   subsets_to_run: [mouse_strain]
